@@ -1,0 +1,1 @@
+<form method='post' action='login'><input name='email'><input name='password'><button>Login</button></form>

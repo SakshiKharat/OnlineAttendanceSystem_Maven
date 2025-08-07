@@ -1,0 +1,1 @@
+<h2>Welcome, Admin!</h2><a href='logout'>Logout</a>

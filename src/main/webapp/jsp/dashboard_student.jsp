@@ -1,0 +1,1 @@
+<h2>Welcome, Student!</h2><a href='logout'>Logout</a>
